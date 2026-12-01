@@ -49,7 +49,7 @@ int main(void){
 
  if(input>0 && output>=0)
 {
-    printf("The efficiency of the transformer is %f\n",calculateEfficiency(output,input));
+    printf("The efficiency of the transformer is %f%%\n",calculateEfficiency(output,input));
 }
 else{
     printf("error:invalid input or output\n");
@@ -65,10 +65,10 @@ scanf("%f",&apparentPower);
 printf("enter the rated power :\n");
 scanf("%f",&ratedPower);
 
-printf("percentage loading is %f\n",calculateLoading(apparentPower,ratedPower));
+printf("percentage loading is %f%%\n",calculateLoading(apparentPower,ratedPower));
 
 /*calculations of losses*/
-printf("total losses = copper loss+ iron loss = %f",input-output);
+printf("total losses = copper loss+ iron loss = %fW",input-output);
 
     return 0;
 }
