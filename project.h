@@ -18,17 +18,14 @@ float calculateRMS(float peak);
 float singlePhasePower(float V, float I, float pf);
 float threePhasePower(float V, float I, float pf);
 float calculateAverage(float peak);
-void compareSingleAndThreePhase(float V1, float I1,float V3, float I3, float pf);
+void compareSingleAndThreePhase(float V1, float I1,
+                                float V3, float I3, float pf);
+
 
 // MEMBER 4: TRANSFORMER
 float calculateTurnsRatio(float V1, float V2);
 float calculateEfficiency(float output, float input);
 float calculateLoading(float apparentPower, float ratedPower);
-
-// MEMBER 5: INTERFACE
-void displayMenu(void);
-void displayDashboard(void);
-int getUserChoice(void);
 
 // MEMBER 6: ENERGY MANAGEMENT
 float calculateEnergy(float power, float hours);
